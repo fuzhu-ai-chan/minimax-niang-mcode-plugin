@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>MiniMax 娘 · 奇幻歌姬桌宠</title>
+    <style>
+      html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: transparent;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      #wrap {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+      }
+      #canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        cursor: grab;
+      }
+      #canvas.dragging {
+        cursor: grabbing;
+      }
+      #badge {
+        position: absolute;
+        top: 6px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 3px 9px;
+        border-radius: 999px;
+        font: 600 11px/1.3 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        color: #fff;
+        background: rgba(20, 24, 38, 0.86);
+        border: 1px solid rgba(255, 118, 89, 0.55);
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+        white-space: nowrap;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 220ms ease, transform 220ms ease;
+      }
+      #badge.show {
+        opacity: 1;
+      }
+      #badge[data-status='awaiting'] {
+        background: rgba(235, 92, 68, 0.92);
+        border-color: #ffd099;
+      }
+      #badge[data-status='error'] {
+        background: rgba(214, 42, 78, 0.94);
+        border-color: #ff9bb0;
+      }
+      #badge[data-status='running'] {
+        background: rgba(242, 87, 126, 0.9);
+        border-color: #ffb09c;
+      }
+      #badge[data-status='completed'] {
+        background: rgba(44, 165, 141, 0.9);
+        border-color: #9ff0dc;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="wrap">
+      <div id="badge"></div>
+      <canvas id="canvas"></canvas>
+    </div>
+    <script src="pet.js"></script>
+  </body>
+</html>

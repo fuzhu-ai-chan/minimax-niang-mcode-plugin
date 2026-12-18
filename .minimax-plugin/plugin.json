@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "name": "minimax-niang-fuzhu",
+  "displayName": "MiniMax 娘 · 深海声影全家桶 (by 甶丶)",
+  "version": "1.0.1",
+  "description": "MIT-licensed MiniMax-niang (@fuzhu-ai-chan / @甶丶) full appearance bundle for MiniMax Code Desktop: 1080p startup animation with pure instrumental music, 3 seamless 1080p looping live wallpapers (rendered with MiniMax H3) plus 3 matching 1080p static wallpapers, 2 dual-mode light/dark themes (Coral Song & Studio Noir), a native 73-frame desktop pet with 16-way eye gaze tracking, and a setup/preset guide Skill. Requires a MiniMax Code version that supports plugin appearance.",
+  "author": "fuzhu-ai-chan (@甶丶)",
+  "icon": "icon.png",
+  "category": "Tools",
+  "exampleQueries": [
+    "Guide me to apply the MiniMax-niang startup animation, live wallpaper, and desktop pet",
+    "Recommend the best MiniMax-niang theme and wallpaper pairing for dark or light mode",
+    "Help me troubleshoot why the MiniMax-niang startup animation was replaced on restart"
+  ],
+  "apps": [],
+  "mcpServers": [],
+  "skills": [
+    "skills/minimax-niang-pack/SKILL.md"
+  ],
+  "appearance": "appearance/appearance.json"
+}

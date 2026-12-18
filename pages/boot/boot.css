@@ -1,0 +1,79 @@
+/*
+ * html & body MUST remain transparent so body.leaving dissolves cleanly into MiniMax Code's main window.
+ * #stage carries the deep ocean base color and fades out together with body.
+ */
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  cursor: default;
+  user-select: none;
+}
+body {
+  transition: opacity var(--fade-ms, 800ms) ease;
+}
+body.leaving {
+  opacity: 0;
+}
+#stage,
+#poster,
+#clip,
+#veil {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#stage {
+  background: #070a14;
+}
+#poster,
+#clip {
+  object-fit: cover;
+}
+#clip {
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+#clip.playing {
+  opacity: 1;
+}
+#veil {
+  background: #05070e;
+  opacity: 0.72;
+  pointer-events: none;
+  transition: opacity 420ms ease-out;
+}
+#veil.revealed {
+  opacity: 0;
+}
+#progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+}
+#progress.hidden {
+  display: none;
+}
+#bar {
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #e8437a 0%, #ff7659 60%, #ffd49c 100%);
+  box-shadow: 0 0 10px rgba(255, 118, 89, 0.7);
+  transition: width 360ms ease;
+}
+#hint {
+  position: absolute;
+  right: 20px;
+  bottom: 14px;
+  margin: 0;
+  font: 12px/1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  color: rgba(255, 240, 244, 0.62);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+}

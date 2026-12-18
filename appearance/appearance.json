@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "minimax-coral-song",
+      "label": "MiniMax 声影珊瑚 · Coral Song",
+      "description": "草莓玫红与珊瑚橘点缀的深海/晨光双模式主题，完美适配奇幻 a 线与浅色壁纸。",
+      "preview": {
+        "canvas": "#0E1220",
+        "surface": "#161C2E",
+        "accent": "#F2577E",
+        "text": "#F5EFF3"
+      },
+      "modes": {
+        "dark": {
+          "colors": {
+            "bg_default_primary": "#0D111D",
+            "bg_default_secondary": "#141A2B",
+            "bg_default_tertiary": "#1C243A",
+            "bg_grouped_primary": "#111726",
+            "bg_interaction_primary_default": "#F2577E",
+            "bg_interaction_primary_hover": "#FF7659",
+            "border_default": "#2A324D",
+            "border_light": "#20273D",
+            "border_accent": "#F2577E",
+            "icon_default_primary": "#F5DDE6",
+            "text_default_primary": "#F5EFF3",
+            "text_default_secondary": "#B9B5C8",
+            "text_default_tertiary": "#86829B",
+            "text_default_accent": "#FF7A63"
+          },
+          "code": {
+            "default": "#EFEBF5",
+            "muted": "#8A87A0",
+            "comment": "#6D7491",
+            "keyword": "#FF6692",
+            "string": "#FFAD70",
+            "function": "#7AD7F0",
+            "type": "#D5A6FF",
+            "property": "#FFA0B8",
+            "number": "#FFD17A"
+          },
+          "backdrop": {
+            "base": "#0D111D",
+            "glowPrimary": "#3A1935",
+            "glowSecondary": "#122B42"
+          }
+        },
+        "light": {
+          "colors": {
+            "bg_default_primary": "#FCF8F7",
+            "bg_default_secondary": "#F6EEEC",
+            "bg_default_tertiary": "#EFE2DF",
+            "bg_grouped_primary": "#F9F2F0",
+            "bg_interaction_primary_default": "#E03F6E",
+            "bg_interaction_primary_hover": "#F06452",
+            "border_default": "#E5D2D0",
+            "border_light": "#F0E2E0",
+            "border_accent": "#E03F6E",
+            "icon_default_primary": "#3A2632",
+            "text_default_primary": "#211720",
+            "text_default_secondary": "#5E4D58",
+            "text_default_tertiary": "#8E7B87",
+            "text_default_accent": "#D93A68"
+          },
+          "code": {
+            "default": "#261D26",
+            "muted": "#857480",
+            "comment": "#968591",
+            "keyword": "#D62E68",
+            "string": "#C75A2C",
+            "function": "#1F7A99",
+            "type": "#8A46B8",
+            "property": "#B83B68",
+            "number": "#B86B16"
+          },
+          "backdrop": {
+            "base": "#FCF8F7",
+            "glowPrimary": "#FCE0DC",
+            "glowSecondary": "#DFF1F7"
+          }
+        }
+      },
+      "recipe": {
+        "elevation": "soft",
+        "shape": {
+          "controlRadius": 8,
+          "surfaceRadius": 14,
+          "composerRadius": 18,
+          "messageRadius": 14
+        }
+      }
+    },
+    {
+      "id": "minimax-studio-noir",
+      "label": "MiniMax 暗夜导播 · Studio Noir",
+      "description": "炭黑演播室 × 珊瑚霓虹极客高对比主题（支持日夜切换），适配科幻 b 线壁纸。",
+      "preview": {
+        "canvas": "#111217",
+        "surface": "#1A1C24",
+        "accent": "#FF6A55",
+        "text": "#F2F2F5"
+      },
+      "modes": {
+        "dark": {
+          "colors": {
+            "bg_default_primary": "#101116",
+            "bg_default_secondary": "#171921",
+            "bg_default_tertiary": "#20232E",
+            "bg_grouped_primary": "#14161D",
+            "bg_interaction_primary_default": "#FF6352",
+            "bg_interaction_primary_hover": "#F24976",
+            "border_default": "#2C303F",
+            "border_light": "#222531",
+            "border_accent": "#FF6352",
+            "icon_default_primary": "#EAEAF0",
+            "text_default_primary": "#F3F3F7",
+            "text_default_secondary": "#B4B7C5",
+            "text_default_tertiary": "#7D8193",
+            "text_default_accent": "#FF7A66"
+          },
+          "code": {
+            "default": "#EFEFF4",
+            "muted": "#828699",
+            "comment": "#696E82",
+            "keyword": "#FF6388",
+            "string": "#FFB370",
+            "function": "#6FD4FF",
+            "type": "#C89BFF",
+            "property": "#FF9888",
+            "number": "#FFE082"
+          },
+          "backdrop": {
+            "base": "#101116",
+            "glowPrimary": "#351822",
+            "glowSecondary": "#1A1E2E"
+          }
+        },
+        "light": {
+          "colors": {
+            "bg_default_primary": "#F9F9FB",
+            "bg_default_secondary": "#F1F1F5",
+            "bg_default_tertiary": "#E6E6EE",
+            "bg_grouped_primary": "#F4F4F8",
+            "bg_interaction_primary_default": "#E04848",
+            "bg_interaction_primary_hover": "#CC3562",
+            "border_default": "#DCDCE6",
+            "border_light": "#E9E9F0",
+            "border_accent": "#E04848",
+            "icon_default_primary": "#262833",
+            "text_default_primary": "#181920",
+            "text_default_secondary": "#555869",
+            "text_default_tertiary": "#84889B",
+            "text_default_accent": "#D93F52"
+          },
+          "code": {
+            "default": "#1E202B",
+            "muted": "#7C8094",
+            "comment": "#8E92A6",
+            "keyword": "#D62D60",
+            "string": "#C45B24",
+            "function": "#1B739E",
+            "type": "#7E42B8",
+            "property": "#B83B4B",
+            "number": "#B56A14"
+          },
+          "backdrop": {
+            "base": "#F9F9FB",
+            "glowPrimary": "#FAE3E0",
+            "glowSecondary": "#E8ECF8"
+          }
+        }
+      },
+      "recipe": {
+        "elevation": "flat",
+        "shape": {
+          "controlRadius": 6,
+          "surfaceRadius": 12,
+          "composerRadius": 14,
+          "messageRadius": 12
+        }
+      }
+    }
+  ],
+  "wallpapers": [
+    {
+      "id": "deep-sea-live",
+      "label": "深海声影 · 奇幻 a 线（动态循环）",
+      "description": "1080P 24fps 无缝循环动态壁纸：深海天光、声波脉动、气泡升腾与柔和眨眼呼吸。",
+      "video": "wallpapers/wp01-deep-sea-live.mp4",
+      "poster": "wallpapers/wp01-deep-sea.webp",
+      "defaults": {
+        "blur": 4,
+        "dim": 24,
+        "readingSurfaceOpacity": 82
+      }
+    },
+    {
+      "id": "studio-director-live",
+      "label": "暗夜导播 · 科幻 b 线（动态循环）",
+      "description": "1080P 24fps 无缝循环动态壁纸：暗夜演播室音轨跳动、胶片触手轻摆与耳机小章鱼律动。",
+      "video": "wallpapers/wp02-studio-live.mp4",
+      "poster": "wallpapers/wp02-studio.webp",
+      "defaults": {
+        "blur": 4,
+        "dim": 26,
+        "readingSurfaceOpacity": 84
+      }
+    },
+    {
+      "id": "morning-tide-live",
+      "label": "晨光海韵 · 浅色专属（动态循环）",
+      "description": "1080P 24fps 无缝循环动态壁纸：清晨海面水波光斑与彩虹气泡，专为浅色模式调校。",
+      "video": "wallpapers/wp03-morning-live.mp4",
+      "poster": "wallpapers/wp03-morning.webp",
+      "defaults": {
+        "blur": 3,
+        "dim": 8,
+        "readingSurfaceOpacity": 80
+      }
+    },
+    {
+      "id": "deep-sea-still",
+      "label": "深海声影 · 奇幻 a 线（高清静态）",
+      "description": "1080P 剧场版高清静态壁纸，零视频解码开销。",
+      "image": "wallpapers/wp01-deep-sea.webp",
+      "defaults": {
+        "blur": 4,
+        "dim": 24,
+        "readingSurfaceOpacity": 82
+      }
+    },
+    {
+      "id": "studio-director-still",
+      "label": "暗夜导播 · 科幻 b 线（高清静态）",
+      "description": "1080P 暗夜演播室高清静态壁纸，零视频解码开销。",
+      "image": "wallpapers/wp02-studio.webp",
+      "defaults": {
+        "blur": 4,
+        "dim": 26,
+        "readingSurfaceOpacity": 84
+      }
+    },
+    {
+      "id": "morning-tide-still",
+      "label": "晨光海韵 · 浅色专属（高清静态）",
+      "description": "1080P 明亮高调静态壁纸，适配浅色护眼主题。",
+      "image": "wallpapers/wp03-morning.webp",
+      "defaults": {
+        "blur": 3,
+        "dim": 8,
+        "readingSurfaceOpacity": 80
+      }
+    }
+  ],
+  "pages": [
+    {
+      "slot": "boot",
+      "entry": "pages/boot/index.html",
+      "label": "MiniMax 娘 · 深海声影开机动画"
+    },
+    {
+      "slot": "pet",
+      "entry": "pages/pet/index.html",
+      "label": "MiniMax 娘 · 奇幻歌姬桌宠"
+    }
+  ],
+  "settings": [
+    {
+      "key": "sound",
+      "label": "开机动画播放原生配乐 / Play startup sound",
+      "description": "开启后播放深海竖琴风铃与温暖和弦启动音效；关闭则静音播放。",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "ending",
+      "label": "开机动画结尾过渡 / Startup ending",
+      "description": "推荐在片尾帧同步溶解，无缝切入同款深海壁纸主界面。",
+      "type": "select",
+      "options": [
+        {
+          "value": "dissolve",
+          "label": "尾帧同步平滑溶解 / Dissolve during final frames"
+        },
+        {
+          "value": "after",
+          "label": "播完后再淡出 / Fade out after playback"
+        }
+      ],
+      "default": "dissolve"
+    },
+    {
+      "key": "fade-ms",
+      "label": "溶解时长 (ms) / Dissolve duration",
+      "type": "number",
+      "min": 200,
+      "max": 3000,
+      "default": 800
+    },
+    {
+      "key": "click-to-skip",
+      "label": "点击画面跳过开机动画 / Click to skip",
+      "description": "若宿主尚未就绪，点击后会等就绪立刻平滑溶解；Esc 随时跳过。",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "show-progress",
+      "label": "显示底部珊瑚声波进度条 / Show progress bar",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "pet-size",
+      "label": "桌宠尺寸 / Desktop pet size",
+      "type": "select",
+      "options": [
+        {
+          "value": "small",
+          "label": "精致小巧 (180×196)"
+        },
+        {
+          "value": "medium",
+          "label": "标准推荐 (220×240)"
+        },
+        {
+          "value": "large",
+          "label": "清晰大号 (268×292)"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "key": "pet-gaze",
+      "label": "桌宠 16 向眼神追踪 / Eye gaze tracking",
+      "description": "空闲时根据鼠标方向切换 16 角度注视动作。",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "pet-badge",
+      "label": "桌宠会话状态徽标 / Show session status badge",
+      "description": "在桌宠头顶轻提示正在干活 / 待审批 / 报错 / 已完成状态。",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
